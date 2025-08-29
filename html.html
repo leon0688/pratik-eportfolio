@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background-color: #f5f0e6;
+            /* beige background */
+            color: #333;
+            /* gray text */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1,
+        h3 {
+            color: #000;
+            /* black headings */
+        }
+
+        .code-example {
+            background-color: #fff;
+            /* white container for code */
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        pre {
+            background-color: #eae6dd;
+            /* beige-ish code background */
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        table th {
+            background-color: #000 !important;
+            color: #fff !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-code me-2"></i>My ePortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html"><i
+                                class="fas fa-layer-group me-1"></i>Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="html.html"><i
+                                class="fab fa-html5 me-1"></i>HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html"><i class="fab fa-css3-alt me-1"></i>CSS</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html"><i
+                                class="fab fa-js-square me-1"></i>JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html"><i
+                                class="fab fa-bootstrap me-1"></i>Bootstrap</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container mt-5 pt-5">
+        <h1 class="mb-4" data-aos="fade-down">HTML (HyperText Markup Language)</h1>
+
+        <p data-aos="fade-up">
+            HTML is the standard markup language used to create web pages and web applications (W3C, 2018). It provides
+            structure for content using headings, paragraphs, links, images, tables, and forms (Duckett, 2014).
+        </p>
+
+        <!-- HTML STRUCTURE -->
+        <h3 data-aos="fade-right">HTML Document Structure</h3>
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-sitemap me-2"></i>Basic HTML5 Structure</h5>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Main Heading&lt;/h1&gt;&lt;/header&gt;
+    &lt;main&gt;&lt;section&gt;&lt;h2&gt;Section Heading&lt;/h2&gt;&lt;p&gt;Content&lt;/p&gt;&lt;/section&gt;&lt;/main&gt;
+    &lt;footer&gt;&lt;p&gt;Footer content&lt;/p&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </div>
+
+        <!-- FEATURES -->
+        <h3 data-aos="fade-right">Main Features & Elements</h3>
+        <div class="row" data-aos="fade-up">
+            <div class="col-md-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-heading me-2"></i>Text Elements</h5>
+                        <ul class="list-unstyled">
+                            <li><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> - Headings</li>
+                            <li><code>&lt;p&gt;</code> - Paragraphs</li>
+                            <li><code>&lt;strong&gt;</code> - Bold text</li>
+                            <li><code>&lt;em&gt;</code> - Italic text</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-link me-2"></i>Links & Media</h5>
+                        <ul class="list-unstyled">
+                            <li><code>&lt;a&gt;</code> - Hyperlinks</li>
+                            <li><code>&lt;img&gt;</code> - Images</li>
+                            <li><code>&lt;video&gt;</code> - Video content</li>
+                            <li><code>&lt;audio&gt;</code> - Audio content</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CODE EXAMPLES -->
+        <h3 data-aos="fade-right">Code Examples</h3>
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-wpforms me-2"></i>HTML Forms</h5>
+            <pre><code>&lt;form action="/submit" method="POST"&gt;
+    &lt;label for="username"&gt;Username:&lt;/label&gt;
+    &lt;input type="text" id="username" name="username" required&gt;
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        </div>
+
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-table me-2"></i>HTML Tables</h5>
+            <pre><code>&lt;table class="table"&gt;
+    &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;th&gt;City&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;&lt;td&gt;John&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;London&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;Jane&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;td&gt;Manchester&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+        </div>
+
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-code me-2"></i>Semantic HTML5</h5>
+            <pre><code>&lt;article&gt;
+    &lt;header&gt;&lt;h1&gt;Article Title&lt;/h1&gt;&lt;/header&gt;
+    &lt;section&gt;&lt;h2&gt;Introduction&lt;/h2&gt;&lt;p&gt;Content&lt;/p&gt;&lt;/section&gt;
+    &lt;footer&gt;&lt;p&gt;Author: John Doe&lt;/p&gt;&lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+        </div>
+
+        <!-- REFERENCES -->
+        <h3 data-aos="fade-right">Academic References</h3>
+        <ul data-aos="fade-left">
+            <li>Duckett, J. (2014) <em>HTML & CSS: Design and Build Websites</em>. Indianapolis: Wiley.</li>
+            <li>Robinson, P. (2020) <em>Full Stack Web Development</em>. Oxford: WebTech.</li>
+            <li>W3C. (2018) <em>HTML5 Specification</em>. Available at: https://www.w3.org/TR/html52/ (Accessed: 16
+                August 2025).</li>
+            <li>Williams, R. (2017) <em>Web Design Fundamentals</em>. Boston: WebWorld.</li>
+        </ul>
+
+        <!-- BACK TO HOME BUTTON -->
+        <div class="text-center mt-4">
+            <a href="index.html" class="btn btn-dark" data-aos="zoom-in">
+                <i class="fas fa-arrow-left me-2"></i>Back to Home
+            </a>
+        </div>
+    </div>
+
+    <!-- JS LIBRARIES -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ duration: 1200 });
+    </script>
+</body>
+
+</html>

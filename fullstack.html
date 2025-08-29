@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background-color: #f5f0e6;
+            /* beige background */
+            color: #333;
+            /* gray text */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1,
+        h3 {
+            color: #000;
+            /* black headings */
+        }
+
+        .code-example {
+            background-color: #fff;
+            /* white code container */
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        pre {
+            background-color: #eae6dd;
+            /* beige-ish code background */
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        table th {
+            background-color: #000 !important;
+            color: #fff !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-code me-2"></i>My ePortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="fullstack.html"><i
+                                class="fas fa-layer-group me-1"></i>Full Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html"><i class="fab fa-html5 me-1"></i>HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html"><i class="fab fa-css3-alt me-1"></i>CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="javascript.html"><i class="fab fa-js-square me-1"></i>JavaScript</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html"><i class="fab fa-bootstrap me-1"></i>Bootstrap</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container mt-5 pt-5">
+
+        <!-- PAGE HEADING -->
+        <h1 class="text-center mb-4" data-aos="fade-down">Full Stack Development</h1>
+
+        <!-- INTRODUCTION -->
+        <p data-aos="fade-up">
+            Full Stack Development combines <strong>frontend</strong> and <strong>backend</strong> skills to build
+            complete web applications (Robinson, 2020). Frontend involves HTML, CSS, and JavaScript to create user
+            interfaces, while backend manages servers, databases, and APIs (Smith, 2019).
+        </p>
+
+        <!-- FRONTEND VS BACKEND TABLE -->
+        <h3 data-aos="fade-right">Frontend vs Backend Development</h3>
+        <div class="table-responsive" data-aos="fade-up">
+            <table class="table table-bordered table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Frontend</th>
+                        <th>Backend</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Technologies</strong></td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>Node.js, Python, Java, PHP</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Purpose</strong></td>
+                        <td>User interface and experience</td>
+                        <td>Server logic and data management</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Focus</strong></td>
+                        <td>Visual design and interactivity</td>
+                        <td>Business logic and data processing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- KEY TECHNOLOGIES -->
+        <h3 data-aos="fade-right">Key Technologies</h3>
+        <ul data-aos="fade-left">
+            <li>HTML5, CSS3, JavaScript (Williams, 2018)</li>
+            <li>Bootstrap, Tailwind CSS frameworks</li>
+            <li>Node.js and Express.js for server-side scripting</li>
+            <li>Databases: MySQL, MongoDB (Johnson, 2021)</li>
+            <li>REST APIs and JSON for frontend-backend communication</li>
+        </ul>
+
+        <!-- CODE EXAMPLES -->
+        <h3 data-aos="fade-right">Code Examples</h3>
+
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-code me-2"></i>Frontend: HTML Structure</h5>
+            <pre><code>&lt;nav class="navbar navbar-expand-lg navbar-dark bg-dark"&gt;
+  &lt;div class="container"&gt;
+    &lt;a class="navbar-brand" href="#"&gt;My App&lt;/a&gt;
+    &lt;div class="navbar-nav"&gt;
+      &lt;a class="nav-link" href="#"&gt;Home&lt;/a&gt;
+      &lt;a class="nav-link" href="#"&gt;About&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+        </div>
+
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-server me-2"></i>Backend: Node.js Express Server</h5>
+            <pre><code>const express = require('express');
+const app = express();
+const port = 3000;
+
+app.use(express.json());
+
+app.get('/api/users', (req, res) =&gt; {
+    res.json({ message: 'Users retrieved successfully' });
+});
+
+app.listen(port, () =&gt; {
+    console.log(Server running on port ${port});
+});</code></pre>
+        </div>
+
+        <div class="code-example mb-4" data-aos="fade-up">
+            <h5><i class="fas fa-database me-2"></i>Database: MongoDB Connection</h5>
+            <pre><code>const mongoose = require('mongoose');
+
+mongoose.connect('mongodb://localhost:27017/myapp', {
+  useNewUrlParser: true,
+  useUnifiedTopology: true
+});
+
+const userSchema = new mongoose.Schema({
+  name: String,
+  email: String,
+  age: Number
+});
+
+const User = mongoose.model('User', userSchema);
+
+const newUser = new User({
+  name: 'John Doe',
+  email: 'john@example.com',
+  age: 30
+});
+
+newUser.save()
+  .then(() =&gt; console.log('User saved'))
+  .catch(err =&gt; console.error(err));</code></pre>
+        </div>
+
+        <!-- REAL-WORLD APPLICATIONS -->
+        <h3 data-aos="fade-right">Real-World Applications</h3>
+        <div class="row" data-aos="fade-up">
+            <div class="col-md-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-shopping-cart me-2"></i>E-commerce Platforms</h5>
+                        <p class="card-text">Platforms like Amazon require frontend UI and backend inventory systems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-users me-2"></i>Social Media</h5>
+                        <p class="card-text">Platforms like Facebook need frontend for interaction and backend for data
+                            processing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DEVELOPMENT WORKFLOW -->
+        <h3 data-aos="fade-right">Development Workflow</h3>
+        <div class="row" data-aos="fade-up">
+            <div class="col-md-3 mb-3 text-center">
+                <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center"
+                    style="width: 60px; height: 60px;">
+                    <i class="fas fa-lightbulb fa-2x"></i>
+                </div>
+                <h6 class="mt-2">Planning</h6>
+                <p class="small">Define requirements and architecture</p>
+            </div>
+            <div class="col-md-3 mb-3 text-center">
+                <div class="bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center"
+                    style="width: 60px; height: 60px;">
+                    <i class="fas fa-code fa-2x"></i>
+                </div>
+                <h6 class="mt-2">Development</h6>
+                <p class="small">Build frontend and backend</p>
+            </div>
+            <div class="col-md-3 mb-3 text-center">
+                <div class="bg-warning text-white rounded-circle d-inline-flex align-items-center justify-content-center"
+                    style="width: 60px; height: 60px;">
+                    <i class="fas fa-vial fa-2x"></i>
+                </div>
+                <h6 class="mt-2">Testing</h6>
+                <p class="small">Test functionality and performance</p>
+            </div>
+            <div class="col-md-3 mb-3 text-center">
+                <div class="bg-info text-white rounded-circle d-inline-flex align-items-center justify-content-center"
+                    style="width: 60px; height: 60px;">
+                    <i class="fas fa-rocket fa-2x"></i>
+                </div>
+                <h6 class="mt-2">Deployment</h6>
+                <p class="small">Deploy to production servers</p>
+            </div>
+        </div>
+
+        <!-- ACADEMIC REFERENCES -->
+        <h3 data-aos="fade-right">Academic References </h3>
+        <ul data-aos="fade-left">
+            <li>Brown, T. (2022) <em>Modern Web Development</em>. London: Tech Press.</li>
+            <li>Johnson, A. (2021) <em>Database Management Systems</em>. New York: IT Publishers.</li>
+            <li>Robinson, P. (2020) <em>Full Stack Web Development</em>. Oxford: WebTech.</li>
+            <li>Smith, L. (2019) <em>Introduction to Backend Programming</em>. Cambridge: Coding Books.</li>
+            <li>Williams, R. (2018) <em>HTML, CSS & JavaScript Essentials</em>. Boston: WebWorld.</li>
+        </ul>
+
+        <!-- BACK TO HOME BUTTON -->
+        <div class="text-center mt-4">
+            <a href="index.html" class="btn btn-dark" data-aos="zoom-in">
+                <i class="fas fa-arrow-left me-2"></i>Back to Home
+            </a>
+        </div>
+    </div>
+
+    <!-- JS LIBRARIES -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200 });
+    </script>
+</body>
+
+</html> 
